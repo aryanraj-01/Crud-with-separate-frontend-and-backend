@@ -1,0 +1,19 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+@model EMS.Core.Models.Department
+
+<h2>Delete Department</h2>
+
+<div class="alert alert-danger col-md-6 mt-3">
+    <p>Are you sure you want to delete department <strong>@Model.Name</strong>?</p>
+    <p class="mb-0 text-muted">@Model.Description</p>
+    <p class="mt-2 mb-0"><small>Note: employees assigned to this department will have their department set to null.</small></p>
+</div>
+
+<form asp-action="Delete" method="post" class="mt-2">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Cancel</a>
+</form>

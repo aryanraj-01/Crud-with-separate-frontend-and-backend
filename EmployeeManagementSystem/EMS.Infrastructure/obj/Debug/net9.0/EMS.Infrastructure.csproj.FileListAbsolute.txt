@@ -1,0 +1,30 @@
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\bin\Debug\net9.0\EMS.Infrastructure.deps.json
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\bin\Debug\net9.0\EMS.Infrastructure.dll
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\bin\Debug\net9.0\EMS.Infrastructure.pdb
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\bin\Debug\net9.0\EMS.Core.dll
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\bin\Debug\net9.0\EMS.Core.pdb
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.AssemblyInfo.cs
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infr.CB012292.Up2Date
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.dll
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\refint\EMS.Infrastructure.dll
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.pdb
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Infrastructure\obj\Debug\net9.0\ref\EMS.Infrastructure.dll
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\bin\Debug\net9.0\EMS.Infrastructure.deps.json
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\bin\Debug\net9.0\EMS.Infrastructure.dll
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\bin\Debug\net9.0\EMS.Infrastructure.pdb
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\bin\Debug\net9.0\EMS.Core.dll
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\bin\Debug\net9.0\EMS.Core.pdb
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.csproj.AssemblyReference.cache
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.AssemblyInfoInputs.cache
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.AssemblyInfo.cs
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.csproj.CoreCompileInputs.cache
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infr.CB012292.Up2Date
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.dll
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\refint\EMS.Infrastructure.dll
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\EMS.Infrastructure.pdb
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Infrastructure\obj\Debug\net9.0\ref\EMS.Infrastructure.dll

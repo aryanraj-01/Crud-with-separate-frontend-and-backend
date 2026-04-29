@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="EMS.Core/EMS.Core.csproj" />
+  <Project Path="EMS.Infrastructure/EMS.Infrastructure.csproj" />
+  <Project Path="EMS.Web/EMS.Web.csproj" />
+</Solution>

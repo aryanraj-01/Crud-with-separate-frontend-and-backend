@@ -1,0 +1,69 @@
+﻿@{
+    Layout = null;
+}
+@model EMS.Web.ViewModels.SetSecurityQuestionsVM
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Set Security Questions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="bg-light">
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-5">
+                <div class="card shadow">
+                    <div class="card-body p-4">
+                        <h4 class="mb-1">Set Security Questions</h4>
+                        <p class="text-muted small mb-4">These will be used to verify your identity if you forget your password.</p>
+
+                        <form method="post">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="userId" value="@ViewBag.UserId" />
+
+                            <div class="mb-3">
+                                <label class="form-label">Question 1</label>
+                                <select asp-for="Question1" class="form-select">
+                                    <option value="">— Choose a question —</option>
+                                    <option>What was the name of your first pet?</option>
+                                    <option>What is your mother's maiden name?</option>
+                                    <option>What city were you born in?</option>
+                                    <option>What was the name of your primary school?</option>
+                                    <option>What is the name of your favourite childhood friend?</option>
+                                </select>
+                                <span asp-validation-for="Question1" class="text-danger small"></span>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Answer 1</label>
+                                <input asp-for="Answer1" class="form-control" />
+                                <span asp-validation-for="Answer1" class="text-danger small"></span>
+                            </div>
+
+                            <div class="mb-3 mt-4">
+                                <label class="form-label">Question 2</label>
+                                <select asp-for="Question2" class="form-select">
+                                    <option value="">— Choose a question —</option>
+                                    <option>What was the make of your first car?</option>
+                                    <option>What is your favourite movie?</option>
+                                    <option>What street did you grow up on?</option>
+                                    <option>What was your childhood nickname?</option>
+                                    <option>What is your oldest sibling's middle name?</option>
+                                </select>
+                                <span asp-validation-for="Question2" class="text-danger small"></span>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Answer 2</label>
+                                <input asp-for="Answer2" class="form-control" />
+                                <span asp-validation-for="Answer2" class="text-danger small"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-success w-100 mt-2">Save & Continue to Login</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

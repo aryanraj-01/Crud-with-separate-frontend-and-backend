@@ -1,0 +1,30 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h2 class="mb-4">Admin Dashboard</h2>
+
+<div class="row g-3">
+    <div class="col-md-4">
+        <div class="card border-0 bg-primary text-white shadow-sm">
+            <div class="card-body">
+                <h6 class="card-title">Total Employees</h6>
+                <h2 class="mb-0">@ViewBag.TotalEmployees</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card border-0 bg-success text-white shadow-sm">
+            <div class="card-body">
+                <h6 class="card-title">Total Departments</h6>
+                <h2 class="mb-0">@ViewBag.TotalDepartments</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-4 d-flex gap-2">
+    <a href="/Employees" class="btn btn-outline-primary">Manage Employees</a>
+    <a href="/Departments" class="btn btn-outline-success">Manage Departments</a>
+</div>

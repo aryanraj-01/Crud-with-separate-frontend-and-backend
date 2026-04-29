@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|solutionrelative:ems.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|solutionrelative:ems.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.web\\controllers\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|solutionrelative:ems.web\\controllers\\authapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.web\\controllers\\employeeapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|solutionrelative:ems.web\\controllers\\employeeapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.web\\viewmodels\\viewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|solutionrelative:ems.web\\viewmodels\\viewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.web\\controllers\\departmentapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|solutionrelative:ems.web\\controllers\\departmentapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68961994-8760-E338-8AFA-D21CE8793432}|EMS.Infrastructure\\EMS.Infrastructure.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68961994-8760-E338-8AFA-D21CE8793432}|EMS.Infrastructure\\EMS.Infrastructure.csproj|solutionrelative:ems.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.web\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|solutionrelative:ems.web\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03C133C3-89B6-77DB-1441-BEB5EF8418DE}|EMS.Core\\EMS.Core.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.core\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03C133C3-89B6-77DB-1441-BEB5EF8418DE}|EMS.Core\\EMS.Core.csproj|solutionrelative:ems.core\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|d:\\dotnetinterview\\deosoft_learning\\employeemanagementsystem\\ems.web\\viewmodels\\tokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{752FFFFA-8157-9F04-4905-FA11A7041C49}|EMS.Web\\EMS.Web.csproj|solutionrelative:ems.web\\viewmodels\\tokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewModels.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\ViewModels\\ViewModels.cs",
+              "RelativeDocumentMoniker": "EMS.Web\\ViewModels\\ViewModels.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\ViewModels\\ViewModels.cs",
+              "RelativeToolTip": "EMS.Web\\ViewModels\\ViewModels.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA3wEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T11:35:10.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentApiController.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\DepartmentApiController.cs",
+              "RelativeDocumentMoniker": "EMS.Web\\Controllers\\DepartmentApiController.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\DepartmentApiController.cs",
+              "RelativeToolTip": "EMS.Web\\Controllers\\DepartmentApiController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowC8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:38:17.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EMS.Web\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EMS.Web\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAmwFkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T06:25:34.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Core\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "EMS.Core\\Models\\RefreshToken.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Core\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "EMS.Core\\Models\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6wAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T07:05:46.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeApiController.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\EmployeeApiController.cs",
+              "RelativeDocumentMoniker": "EMS.Web\\Controllers\\EmployeeApiController.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\EmployeeApiController.cs",
+              "RelativeToolTip": "EMS.Web\\Controllers\\EmployeeApiController.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T06:24:40.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EMS.Web\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EMS.Web\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:27:20.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Program.cs",
+              "RelativeDocumentMoniker": "EMS.Web\\Program.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Program.cs",
+              "RelativeToolTip": "EMS.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T04:11:26.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TokenRequest.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\ViewModels\\TokenRequest.cs",
+              "RelativeDocumentMoniker": "EMS.Web\\ViewModels\\TokenRequest.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\ViewModels\\TokenRequest.cs",
+              "RelativeToolTip": "EMS.Web\\ViewModels\\TokenRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T01:03:33.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthApiController.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\AuthApiController.cs",
+              "RelativeDocumentMoniker": "EMS.Web\\Controllers\\AuthApiController.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Web\\Controllers\\AuthApiController.cs",
+              "RelativeToolTip": "EMS.Web\\Controllers\\AuthApiController.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAkwNsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:58:13.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EMS.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "D:\\DotNetInterview\\Deosoft_Learning\\EmployeeManagementSystem\\EMS.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "EMS.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAcwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T10:03:29.71Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

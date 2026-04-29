@@ -1,0 +1,24 @@
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\bin\Debug\net9.0\EMS.Core.deps.json
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\bin\Debug\net9.0\EMS.Core.dll
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\bin\Debug\net9.0\EMS.Core.pdb
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\obj\Debug\net9.0\EMS.Core.csproj.AssemblyReference.cache
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\obj\Debug\net9.0\EMS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\obj\Debug\net9.0\EMS.Core.AssemblyInfoInputs.cache
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\obj\Debug\net9.0\EMS.Core.AssemblyInfo.cs
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\obj\Debug\net9.0\EMS.Core.csproj.CoreCompileInputs.cache
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\obj\Debug\net9.0\EMS.Core.dll
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\obj\Debug\net9.0\refint\EMS.Core.dll
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\obj\Debug\net9.0\EMS.Core.pdb
+C:\Users\Aryan Raj\Downloads\EMS_Dapper_Final (1)\EMS_Dapper\EMS.Core\obj\Debug\net9.0\ref\EMS.Core.dll
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\bin\Debug\net9.0\EMS.Core.deps.json
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\bin\Debug\net9.0\EMS.Core.dll
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\bin\Debug\net9.0\EMS.Core.pdb
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\obj\Debug\net9.0\EMS.Core.csproj.AssemblyReference.cache
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\obj\Debug\net9.0\EMS.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\obj\Debug\net9.0\EMS.Core.AssemblyInfoInputs.cache
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\obj\Debug\net9.0\EMS.Core.AssemblyInfo.cs
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\obj\Debug\net9.0\EMS.Core.csproj.CoreCompileInputs.cache
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\obj\Debug\net9.0\EMS.Core.dll
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\obj\Debug\net9.0\refint\EMS.Core.dll
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\obj\Debug\net9.0\EMS.Core.pdb
+D:\DotNetInterview\Deosoft_Learning\EmployeeManagementSystem\EMS.Core\obj\Debug\net9.0\ref\EMS.Core.dll
